@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img width="287" height="287" alt="mbappe-mbappe-2018" src="https://github.com/user-attachments/assets/caf94dcf-be8a-447b-a02e-6be3066c52f7" />
+  <img width="920" height="624" alt="ascii_loop_22" src="https://github.com/user-attachments/assets/f3bfd2ca-a24f-4dc2-b968-a9f00b195c9d" />
 </p>
 
-<h1 align="center">Extraordinary outcomes follow extraordinary work, not extraordinary people, bro.</h1>
+<h1 align="center">Do i wanna know?</h1>
